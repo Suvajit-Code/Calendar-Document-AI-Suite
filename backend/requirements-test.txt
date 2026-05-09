@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-dotenv
+PyJWT
+cryptography
+email-validator
+sqlalchemy
+psycopg[binary]
+python-multipart
+aiofiles
+pillow
+requests
+httpx
+pytest
+pytest-asyncio
